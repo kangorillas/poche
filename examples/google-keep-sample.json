@@ -1,0 +1,32 @@
+{
+  "title": "Shopping List",
+  "textContent": "Groceries to buy this weekend",
+  "listContent": [
+    {
+      "text": "Milk",
+      "isChecked": false
+    },
+    {
+      "text": "Bread",
+      "isChecked": true
+    },
+    {
+      "text": "Eggs",
+      "isChecked": false
+    }
+  ],
+  "labels": [
+    {
+      "name": "shopping"
+    },
+    {
+      "name": "groceries"
+    }
+  ],
+  "color": "BLUE",
+  "isPinned": false,
+  "isArchived": false,
+  "isTrashed": false,
+  "createdTimestampUsec": 1640995200000000,
+  "userEditedTimestampUsec": 1641081600000000
+}

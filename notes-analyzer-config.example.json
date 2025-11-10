@@ -1,0 +1,8 @@
+{
+  "output": "./obsidian-vault",
+  "sources": {
+    "google_keep": "/path/to/google/takeout/Keep",
+    "apple_notes": "/path/to/apple/notes/export",
+    "google_tasks": "/path/to/google/takeout/Tasks"
+  }
+}

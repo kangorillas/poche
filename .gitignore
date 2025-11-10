@@ -3,4 +3,5 @@ cache/*
 vendor
 composer.phar
 db/poche.sqlite
-inc/poche/config.inc.php
+inc/poche/config.inc.phptest-vault/
+obsidian-vault/
